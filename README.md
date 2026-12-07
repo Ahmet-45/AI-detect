@@ -124,3 +124,7 @@ Klasörler:
 
 - Her kaynaktan birkaç yüz örneğe ulaşınca BERTurk ince ayarını dene ve sınıflandırıcıyla karşılaştır.
 - Kendi yazdığın, gerçekten insan yazısı olduğunu bildiğin metinleri "İnsan yazısı" olarak ekle.
+
+## Lisans
+
+Kod [MIT lisansı](LICENSE) ile yayımlanmıştır: adın korunması şartıyla herkes kullanabilir, değiştirebilir ve paylaşabilir. İnsan metinleri depoda yoktur, kaynak lisansları için "Veri lisansı" bölümüne bak.
