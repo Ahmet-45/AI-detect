@@ -1,0 +1,9 @@
+Güneş enerjisi, Dünya'ya ulaşan güneş ışınlarından elektrik veya ısı elde edilmesini sağlayan yenilenebilir enerji kaynaklarından biridir. Fosil yakıtların aksine enerji üretimi sırasında doğrudan karbon salımı oldukça düşüktür. Bu özelliği sayesinde iklim değişikliğiyle mücadele ve enerji kaynaklarının çeşitlendirilmesi açısından önemli bir seçenek olarak değerlendirilmektedir.
+
+Güneş enerjisinden elektrik üretmenin en yaygın yöntemlerinden biri fotovoltaik sistemlerdir. Bu sistemlerde kullanılan güneş panelleri, yarı iletken malzemeler aracılığıyla ışık enerjisini elektrik enerjisine dönüştürür. Panellerin temel bileşenlerinden biri silikondur. Güneş ışığı panel yüzeyine ulaştığında fotonlar, yarı iletken içerisindeki elektronların hareketlenmesini sağlar. Böylece elektrik akımı oluşturulabilir.
+
+Fotovoltaik sistemler çatılara, açık arazilere ve uygun altyapıya sahip farklı alanlara kurulabilir. Üretilen elektrik doğrudan tüketilebilir, şebekeye aktarılabilir veya bataryalarda depolanabilir. Özellikle elektrik şebekesine erişimin zor olduğu bölgelerde bağımsız enerji sistemleri önemli avantajlar sunmaktadır.
+
+Bununla birlikte güneş enerjisinin bazı sınırlamaları vardır. Elektrik üretimi güneş ışığının yoğunluğuna bağlıdır ve gece saatlerinde paneller üretim yapamaz. Bulutlu hava koşulları da üretim miktarını azaltabilir. Bu nedenle enerji depolama sistemlerinin geliştirilmesi ve farklı enerji kaynaklarıyla birlikte kullanılması önemlidir.
+
+Güneş panellerinin üretiminde kullanılan ham maddelerin çıkarılması, üretim süreçlerinin enerji ihtiyacı ve kullanım ömrü sonunda ortaya çıkan atıklar da değerlendirilmelidir. Sürdürülebilir bir enerji politikası, yalnızca elektrik üretim aşamasını değil, teknolojinin bütün yaşam döngüsünü dikkate almalıdır.

@@ -1,0 +1,13 @@
+# torch'u GPU destekli kurmak için önce:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch
+transformers>=4.56
+accelerate
+bitsandbytes          # ikinci görüş modelini 4-bit yüklemek için
+triton-windows        # bitsandbytes'ın Windows'ta istediği derleyici (Linux'ta: triton)
+scikit-learn          # ana sınıflandırıcı
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+python-docx

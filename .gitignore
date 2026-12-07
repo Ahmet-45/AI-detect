@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# eğitilmiş model ve önbellekler (yeniden üretilebilir)
+models/
+data/.lm_cache.json
+data/.model_compare/
+
+# insan metinleri: telif/lisans nedeniyle depoya konmaz, tools/ altındaki script'lerle indirilir
+data/human/

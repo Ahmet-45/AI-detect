@@ -1,0 +1,13 @@
+Merhaba Arkadaşlar,
+
+Bugün size uzun süredir üzerinde çalıştığımız mobil uygulama projesindeki son gelişmeleri anlatmak istiyorum. Projeye başladığımızda amacımız, üniversite öğrencilerinin ders programlarını ve günlük görevlerini tek bir platform üzerinden takip edebilmesini sağlamaktı. İlk aşamada oldukça basit bir takvim uygulaması düşünmüştük. Ancak kullanıcılarla yaptığımız görüşmelerden sonra projenin kapsamını genişletmeye karar verdik.
+
+Uygulamanın yeni sürümünde ders programı oluşturma, sınav tarihlerini kaydetme ve kişisel hatırlatıcı ekleme özellikleri bulunuyor. Ayrıca kullanıcılar tamamladıkları görevleri işaretleyerek haftalık ilerlemelerini takip edebiliyor. Bu özellik özellikle yoğun ders dönemlerinde yapılacak işlerin daha düzenli yönetilmesine yardımcı olabilir.
+
+Geliştirme sürecinde en fazla zamanımızı veri senkronizasyonu ve kullanıcı arayüzü aldı. Farklı cihazlarda aynı hesapla oturum açıldığında bilgilerin güncel kalmasını sağlamak düşündüğümüzden daha karmaşık çıktı. Birkaç kez hatalı veri kaydı yaşadık ve sistemi yeniden düzenlemek zorunda kaldık.
+
+Önümüzdeki hafta uygulamanın beta sürümünü sınırlı sayıda kullanıcıya açmayı planlıyoruz. Bu süreçte kullanıcıların geri bildirimlerini toplayarak hataları belirleyeceğiz. Özellikle uygulamanın kullanım kolaylığı ve performansı hakkında görüş almak istiyoruz.
+
+Projeye katkıda bulunmak isteyen arkadaşlar benimle iletişime geçebilir. Test sürecine katılmak veya geliştirme ekibine destek olmak isteyen herkese kapımız açık.
+
+Görüşmek üzere.

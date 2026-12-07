@@ -1,0 +1,7 @@
+Fotosentez, yeşil bitkilerin, alglerin ve bazı bakterilerin güneş ışığını kullanarak kendi besinlerini üretmesini sağlayan hayati bir süreçtir. Bu süreç sayesinde canlılar, ışık enerjisini kimyasal enerjiye dönüştürür ve dünyadaki yaşamın devamlılığı için gerekli olan oksijeni atmosfere salar.
+
+Fotosentez temel olarak iki aşamada gerçekleşir: ışığa bağımlı reaksiyonlar ve ışıktan bağımsız reaksiyonlar. Işığa bağımlı reaksiyonlar kloroplastların tilakoit zarlarında meydana gelir. Bu aşamada klorofil pigmenti güneş ışığını soğurur ve suyun parçalanmasıyla oksijen açığa çıkar. Aynı zamanda ATP ve NADPH gibi enerji taşıyıcı moleküller üretilir.
+
+İkinci aşama olan ışıktan bağımsız reaksiyonlar, diğer adıyla Calvin döngüsü, kloroplastın stroma kısmında gerçekleşir. Bu aşamada ilk evrede üretilen ATP ve NADPH kullanılarak karbondioksit, glikoz gibi organik bileşiklere dönüştürülür.
+
+Sonuç olarak fotosentez, yalnızca bitkiler için değil, tüm ekosistem için büyük önem taşır. Besin zincirinin temelini oluşturur, atmosferdeki oksijen ve karbondioksit dengesini korur ve iklim değişikliğiyle mücadelede kritik bir rol oynar. Bu nedenle fotosentezi anlamak, doğayı ve yaşamı anlamak açısından son derece önemlidir.

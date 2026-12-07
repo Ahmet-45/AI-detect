@@ -1,0 +1,7 @@
+Hızla büyüyen teknoloji şirketimizde, yazılım geliştirme ekibimize katılacak dinamik ve yenilikçi bir Kıdemli Backend Geliştirici arıyoruz.
+
+Bu pozisyonda, yüksek trafikli web uygulamalarımızın sunucu tarafı mimarisini tasarlayacak ve geliştireceksiniz. Ölçeklenebilir ve güvenli API'ler oluşturmak, mevcut sistemlerin performansını optimize etmek ve ekip arkadaşlarınıza teknik konularda mentorluk yapmak temel sorumluluklarınız arasında yer alacak. Ürün ve tasarım ekipleriyle yakın iş birliği içinde çalışarak kullanıcılarımıza en iyi deneyimi sunmayı hedefleyeceksiniz.
+
+Aradığımız adayın bilgisayar mühendisliği veya ilgili bölümlerden mezun olması, backend geliştirme alanında en az beş yıllık deneyime sahip olması beklenmektedir. Python veya Go dillerinden birine hâkim olmak, ilişkisel ve NoSQL veritabanları konusunda deneyim sahibi olmak ve bulut altyapıları hakkında bilgi sahibi olmak tercih sebebidir.
+
+Size rekabetçi bir maaş paketi, esnek çalışma saatleri, hibrit çalışma modeli, özel sağlık sigortası ve sürekli öğrenmeyi destekleyen bir eğitim bütçesi sunuyoruz. Eğer siz de teknolojiyle fark yaratmak isteyen bir ekibin parçası olmak istiyorsanız, başvurunuzu bekliyoruz!

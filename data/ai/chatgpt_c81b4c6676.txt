@@ -1,0 +1,11 @@
+Konu: Yazılım Geliştirme Stajyeri
+
+Şirketimiz bünyesinde yürütülen yazılım geliştirme projelerinde görev almak üzere, öğrenmeye açık ve takım çalışmasına yatkın bir yazılım geliştirme stajyeri arıyoruz. Bilgisayar mühendisliği, yazılım mühendisliği veya ilgili bölümlerde öğrenim gören üniversite öğrencilerinin başvuruları değerlendirilecektir.
+
+Adayların temel programlama bilgisine sahip olması ve en az bir programlama diliyle uygulama geliştirmiş olması beklenmektedir. Python, Java veya JavaScript dillerinden herhangi birinde temel düzeyde deneyim sahibi olmak tercih sebebidir. Ayrıca veri yapıları, algoritmalar ve nesne yönelimli programlama konularında bilgi sahibi olunması önemlidir.
+
+Staj süresince adaylar, deneyimli yazılım geliştiricilerle birlikte gerçek projelerde çalışma fırsatı bulacaktır. Görevler arasında mevcut kodların incelenmesi, küçük yazılım modüllerinin geliştirilmesi, hata ayıklama süreçlerine destek verilmesi ve teknik dokümantasyon hazırlanması yer almaktadır. Ekip içerisinde kullanılan Git gibi sürüm kontrol araçlarına aşinalık avantaj sağlayacaktır.
+
+Başvuracak adayların problem çözme becerilerinin gelişmiş olması, teknik konuları araştırmaktan çekinmemesi ve gerektiğinde soru sorabilmesi beklenmektedir. Daha önce geliştirilmiş bireysel veya akademik projelerin paylaşılması değerlendirme sürecinde olumlu katkı sağlayacaktır.
+
+Staj programı haftada beş gün olarak planlanmıştır. Çalışma düzeni ve başlangıç tarihi, seçilen adaylarla yapılacak görüşmeler sırasında netleştirilecektir. Başvuruların öz geçmiş ve varsa GitHub proje bağlantılarıyla birlikte insan kaynakları birimine iletilmesi gerekmektedir.

@@ -1,0 +1,9 @@
+Şirketimiz, şehir içi lojistik faaliyetlerinde kullanılmak üzere yeni bir depo otomasyon sisteminin kurulmasına yönelik hazırlıklarını tamamladı. Proje kapsamında mevcut depolama alanlarının dijital olarak yönetilmesi, ürün hareketlerinin gerçek zamanlı takip edilmesi ve sipariş hazırlama süreçlerinin hızlandırılması hedefleniyor.
+
+Yeni sistemin temel bileşenlerinden biri, barkod ve radyo frekanslı tanımlama teknolojilerinden yararlanan ürün takip altyapısı olacak. Bu sayede depoya giren ve depodan çıkan ürünlerin kayıtları otomatik olarak güncellenecek. Çalışanların ürünlerin fiziksel konumlarını manuel olarak kontrol etme ihtiyacının azaltılması planlanıyor.
+
+Otomasyon yazılımı ayrıca sipariş yoğunluğunu analiz ederek depo içerisindeki ürün yerleşimini optimize edebilecek. Sık sipariş edilen ürünlerin daha kolay erişilebilen alanlarda tutulması, toplama işlemlerinde harcanan zamanı azaltabilir. Bunun yanında stok seviyelerinin düzenli izlenmesi, ürün eksikliği veya gereğinden fazla stok tutulması gibi sorunların önlenmesine katkı sağlayabilir.
+
+Projenin ilk aşamasında sistemin bir depoda pilot olarak uygulanması kararlaştırıldı. Pilot uygulamadan elde edilecek performans verileri değerlendirilerek gerekli teknik düzenlemeler yapılacak. Daha sonra sistemin diğer depolara yaygınlaştırılması gündeme alınacak.
+
+Yetkililer, otomasyon yatırımlarının yalnızca operasyonel hız açısından değil, hata oranlarının azaltılması ve kaynakların daha verimli kullanılması bakımından da önemli olduğunu belirtiyor. Projenin tamamlanmasıyla birlikte teslimat süreçlerinde ölçülebilir iyileşme sağlanması bekleniyor.

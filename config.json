@@ -1,0 +1,10 @@
+{
+  "lm_model": "ytu-ce-cosmos/Turkish-Gemma-9b-v0.1",
+  "lm_quant": "4bit",
+  "lm_method": "perplexity",
+  "lm_threshold_ai": 1.4513,
+  "lm_threshold_human": 1.8911,
+  "max_tokens": 512,
+  "min_segment_words": 40,
+  "max_segment_words": 160
+}

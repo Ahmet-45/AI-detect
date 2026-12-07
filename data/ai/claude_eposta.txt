@@ -1,0 +1,15 @@
+Merhaba Ayşe Hanım,
+
+Umarım bu e-posta sizi iyi bulur. Geçen hafta gerçekleştirdiğimiz toplantıda konuştuğumuz proje takvimiyle ilgili sizi bilgilendirmek istedim.
+
+Ekibimizle yaptığımız değerlendirmeler sonucunda, ilk aşamanın planlandığı gibi ay sonuna kadar tamamlanabileceğini öngörüyoruz. Ancak ikinci aşamada yer alan entegrasyon çalışmaları için tedarikçi firmadan beklediğimiz bazı teknik dokümanlar henüz elimize ulaşmadı. Bu durumun takvimde yaklaşık bir haftalık bir kaymaya neden olabileceğini belirtmek isterim.
+
+Bu gecikmenin projenin genel teslim tarihini etkilememesi için birkaç alternatif çözüm üzerinde çalışıyoruz. Bunlardan ilki, test süreçlerini paralel yürüterek zaman kazanmak; ikincisi ise ek bir geliştiricinin geçici olarak ekibe dahil edilmesi. Her iki seçeneğin de avantaj ve dezavantajlarını içeren kısa bir raporu en geç perşembe gününe kadar sizinle paylaşacağım.
+
+Bu süreçte aklınıza takılan herhangi bir soru ya da eklemek istediğiniz bir husus olursa lütfen benimle iletişime geçmekten çekinmeyin. Uygun olduğunuz bir zamanda kısa bir görüşme de ayarlayabiliriz.
+
+Anlayışınız ve desteğiniz için şimdiden teşekkür ederim.
+
+Saygılarımla,
+Mehmet Yılmaz
+Proje Koordinatörü

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>İz — metindeki yapay zekâ izini arar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="logo" href="#/incele" aria-label="İz ana sayfa">
+        <svg class="logo-trace" viewBox="0 0 40 20" aria-hidden="true">
+          <polyline points="1,12 8,12 8,6 15,6 15,15 22,15 22,4 29,4 29,11 39,11" />
+        </svg>
+        <span>İz</span>
+      </a>
+      <nav class="nav" aria-label="Sayfalar">
+        <a href="#/incele" data-view="analyze">İncele</a>
+        <a href="#/veri" data-view="data">Veri ve model</a>
+      </nav>
+      <p class="status" id="status" role="status" data-state="loading">Bağlanılıyor…</p>
+    </div>
+  </header>
+
+  <!-- ============================== İNCELE ============================== -->
+  <main class="wrap view" id="view-analyze">
+    <section class="intro">
+      <h1>Metindeki makine izini ara.</h1>
+      <p class="lede">Metni yapıştır ya da PDF, Word veya TXT yükle. İz metni bölüm bölüm ölçer ve hangi kısımların yapay zekâ ile yazılmış olabileceğini gösterir.</p>
+    </section>
+
+    <section class="panel input-panel" aria-label="İncelenecek metin">
+      <div class="seg-control" role="tablist" aria-label="Giriş türü">
+        <button role="tab" id="tab-text" aria-selected="true" aria-controls="panel-text">Metin</button>
+        <button role="tab" id="tab-file" aria-selected="false" aria-controls="panel-file" tabindex="-1">Dosya</button>
+      </div>
+
+      <div id="panel-text" role="tabpanel" aria-labelledby="tab-text">
+        <label for="text" class="visually-hidden">İncelenecek metin</label>
+        <textarea id="text" spellcheck="false" placeholder="Metni buraya yapıştır…"></textarea>
+      </div>
+
+      <div id="panel-file" role="tabpanel" aria-labelledby="tab-file" hidden>
+        <label class="drop" id="drop">
+          <input type="file" id="file" accept=".pdf,.docx,.txt,.md">
+          <span class="drop-title" id="drop-title">Dosyayı sürükleyip bırak</span>
+          <span class="drop-sub" id="drop-sub">ya da seçmek için tıkla · PDF, DOCX, TXT · en fazla 20 MB</span>
+        </label>
+      </div>
+
+      <div class="input-foot">
+        <p class="mono-meta" id="wordcount">0 kelime · en az 80 kelime önerilir</p>
+        <div class="actions">
+          <p class="error" id="error" role="alert" hidden></p>
+          <button class="btn btn-primary" id="analyze" disabled>İncele</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="result" id="result" hidden aria-live="polite">
+      <div class="panel verdict">
+        <div class="verdict-main">
+          <p class="eyebrow" id="r-source"></p>
+          <h2 class="verdict-label"><span class="swatch" id="r-swatch"></span><span id="r-label"></span></h2>
+          <p class="warning" id="r-warning" hidden>Metin kısa. Kısa metinlerde skor çok oynar, sonucu ihtiyatla oku.</p>
+          <p class="second" id="r-second"></p>
+        </div>
+        <dl class="tiles">
+          <div class="tile tile-hero"><dt>AI skoru</dt><dd id="r-score"></dd></div>
+          <div class="tile"><dt>Şüpheli kısım</dt><dd id="r-share"></dd></div>
+          <div class="tile"><dt>Bölüm</dt><dd id="r-segments"></dd></div>
+          <div class="tile"><dt>Kelime</dt><dd id="r-words"></dd></div>
+        </dl>
+      </div>
+
+      <figure class="panel chart-panel">
+        <figcaption class="chart-head">
+          <div>
+            <h3>Metin boyunca skor</h3>
+            <p class="chart-sub">Her basamak bir bölüm, yükseldikçe yapay zekâya benziyor. Turuncu bant yapay zekâ bölgesi. Bir basamağa tıklarsan o bölüme gidersin.</p>
+          </div>
+          <button class="btn btn-ghost btn-small" id="toggle-table" aria-pressed="false">Tablo</button>
+        </figcaption>
+        <div class="legend" aria-hidden="true">
+          <span><i class="dot dot-ai"></i>Yapay zekâya benziyor</span>
+          <span><i class="dot dot-mixed"></i>Belirsiz</span>
+          <span><i class="dot dot-human"></i>İnsana benziyor</span>
+        </div>
+        <div class="chart" id="trace" role="img" aria-label="Bölüm skorları grafiği"></div>
+        <div class="table-wrap" id="trace-table" hidden></div>
+        <div class="tooltip" id="tooltip" hidden></div>
+      </figure>
+
+      <article class="panel doc" id="r-doc"></article>
+    </section>
+
+    <section class="notes">
+      <div>
+        <h2>Nasıl çalışır?</h2>
+        <p>Karar, binlerce insan ve yapay zekâ metniyle eğitilmiş bir sınıflandırıcıdan gelir. Sınıflandırıcı kelime ve ek kalıplarına bakar ("özellikle", "önemli bir rol oynar" gibi). <a href="#/veri">Veri sayfasından</a> eklediğin her örnek, yeniden eğitince modele katılır.</p>
+        <p>İkinci görüş, Türkçe bir dil modelinden (Gemma 9B) gelir. Bu model eğitim görmez, metnin ne kadar tahmin edilebilir olduğunu ölçer. İki görüş ayrışırsa sonucu daha temkinli oku.</p>
+      </div>
+      <div>
+        <h2>Sınırlar</h2>
+        <p>Bu bir olasılık tahmini, kesin hüküm değil. Kısa metinler, kalıplı resmî yazılar ve ezber metinler yanlış alarm verebilir. İnsanın elden geçirdiği yapay zekâ metinleri çoğu zaman yakalanmaz.</p>
+      </div>
+      <p class="mono-meta models" id="models"></p>
+    </section>
+  </main>
+
+  <!-- ============================== VERİ ============================== -->
+  <main class="wrap view" id="view-data" hidden>
+    <section class="intro">
+      <h1>Veri ve model</h1>
+      <p class="lede">İz'in sınıflandırıcısı buradaki örneklerden öğrenir. Ne kadar çok ve çeşitli insan ve yapay zekâ metni olursa o kadar isabetli olur.</p>
+    </section>
+
+    <dl class="tiles data-tiles" id="data-tiles">
+      <div class="tile"><dt><i class="dot dot-human"></i>İnsan metni</dt><dd id="d-human">—</dd><p class="tile-sub" id="d-human-src"></p></div>
+      <div class="tile"><dt><i class="dot dot-ai"></i>Yapay zekâ metni</dt><dd id="d-ai">—</dd><p class="tile-sub" id="d-ai-src"></p></div>
+      <div class="tile"><dt>Sınıflandırıcı</dt><dd class="dd-small" id="d-model">—</dd><p class="tile-sub" id="d-model-sub"></p></div>
+    </dl>
+
+    <div class="data-grid">
+      <section class="panel step">
+        <p class="step-no">1</p>
+        <h2>Prompt'u kopyala</h2>
+        <p>Bu metni Gemini ya da ChatGPT'ye gönder. Her cevapta 10 metin yazar. Daha fazlası için aynı sohbette "devam" mesajını gönder. Bu buton her basışta farklı bir üslup ister. Böylece örnekler tek bir prompta benzemez.</p>
+        <pre class="prompt" id="prompt">Bir yapay zekâ metni dedektörü için Türkçe örnek metin topluyorum. Benim için birbirinden farklı 10 metin yaz.
+
+Kurallar:
+- Her metin 150 ile 300 kelime arasında olsun.
+- Her metnin başına tek başına bir satır olarak ayraç koy: ### METİN 1 ###, ### METİN 2 ### ve böyle devam et.
+- En sona tek başına ### SON ### satırını koy.
+- Bunların dışında hiçbir açıklama, giriş ya da kapanış cümlesi yazma.
+- Metinler düz paragraflardan oluşsun. Başlık, madde işareti, tablo ve emoji kullanma.
+- Her metin farklı bir türde ve farklı bir konuda olsun. Türleri şu listeden karışık seç: Vikipedi maddesi tarzında ansiklopedik metin, gazete haberi, öğrenci ödevi, kompozisyon, köşe yazısı, blog yazısı, kısa hikâye, e-posta, dilekçe, ürün incelemesi, gezi yazısı, yemek tarifi, bilimsel açıklama, sosyal medya paylaşımı, iş ilanı, mektup.
+- Her 10 metnin en az 3'ü ansiklopedik metin, en az 2'si gazete haberi olsun.
+- Konular çeşitli olsun: tarih, coğrafya, bilim, spor, ekonomi, sağlık, teknoloji, kültür ve sanat, günlük hayat, Türkiye'deki şehirler ve tanınmış kişiler.
+- Her türü kendi doğal üslubunda yaz: haber resmî, blog samimi, ödev bir öğrencinin ağzından.</pre>
+        <div class="step-actions">
+          <button class="btn btn-ghost" id="copy-prompt">Prompt'u kopyala</button>
+          <button class="btn btn-ghost" id="copy-more">"Devam" mesajını kopyala</button>
+        </div>
+      </section>
+
+      <section class="panel step">
+        <p class="step-no">2</p>
+        <h2>Cevabı yapıştır</h2>
+        <p>Modelin cevabını baştan sona olduğu gibi kopyala ve buraya yapıştır. Ayraçlardan bölünüp ayrı örnekler olarak kaydedilir. Aynı metin iki kez eklenmez.</p>
+        <fieldset class="source-picker">
+          <legend>Kaynak</legend>
+          <div class="seg-control" id="source-picker">
+            <button type="button" data-source="gemini" aria-pressed="true">Gemini</button>
+            <button type="button" data-source="chatgpt" aria-pressed="false">ChatGPT</button>
+            <button type="button" data-source="claude" aria-pressed="false">Claude</button>
+            <button type="button" data-source="diger_ai" aria-pressed="false">Diğer AI</button>
+            <button type="button" data-source="insan" aria-pressed="false">İnsan yazısı</button>
+          </div>
+        </fieldset>
+        <label for="sample-text" class="visually-hidden">Yapıştırılan cevap</label>
+        <textarea id="sample-text" class="textarea-small" spellcheck="false" placeholder="### METİN 1 ###&#10;…"></textarea>
+        <div class="step-actions">
+          <button class="btn btn-primary" id="save-sample" disabled>Örnekleri kaydet</button>
+          <p class="mono-meta" id="save-result" role="status"></p>
+        </div>
+      </section>
+
+      <section class="panel step step-wide">
+        <p class="step-no">3</p>
+        <h2>Modeli eğit</h2>
+        <p>Sınıflandırıcı bütün örneklerle yeniden eğitilir. Dürüst bir ölçüm için her metin, onu hiç görmemiş bir modelle test edilir. İkinci görüş modeli de yeni örnekleri skorlayıp eşiklerini günceller. Yaklaşık 1 dakika, yeni örnek çoksa birkaç dakika sürer.</p>
+        <div class="step-actions">
+          <button class="btn btn-primary" id="calibrate">Modeli eğit</button>
+          <div class="progress" id="cal-progress" hidden><div class="progress-bar" id="cal-bar"></div></div>
+          <p class="mono-meta" id="cal-status" role="status"></p>
+        </div>
+
+        <div class="report" id="cal-report" hidden>
+          <figure class="report-chart">
+            <figcaption>
+              <h3>AI skoru dağılımı</h3>
+              <p class="chart-sub">Her nokta bir örnek metin; skorlar o metni hiç görmemiş modelden. İki grup ne kadar az üst üste binerse ayrım o kadar iyidir.</p>
+            </figcaption>
+            <div class="chart" id="strip" role="img" aria-label="İnsan ve yapay zekâ örneklerinin skor dağılımı"></div>
+          </figure>
+          <div class="report-tables">
+            <div>
+              <h3>Özet</h3>
+              <table class="table" id="methods-table"></table>
+              <p class="table-note">AUROC: 0,5 yazı tura, 1,0 kusursuz ayrım. "Hiç görmediği" testinde o yapay zekâ eğitimden tamamen çıkarılır.</p>
+            </div>
+            <div>
+              <h3>Kaynaklara göre</h3>
+              <table class="table" id="sources-table"></table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
